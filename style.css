@@ -1,0 +1,35 @@
+body {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    transition: background-color 1s;
+
+}
+
+.clock {
+    text-align: center;
+}
+
+#time {
+    color: skyblue;
+    font-size: 60px;
+    font-family: Arial, sans-serif;
+}
+#date {
+    color: palevioletred;
+    font-size: 30px;
+    font-family: Arial, sans-serif;
+}
+#greeting{
+    color: green;
+    font-size: 35px;
+    font-family: Arial, sans-serif;
+}
